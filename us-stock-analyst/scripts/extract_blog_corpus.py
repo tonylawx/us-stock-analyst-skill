@@ -30,6 +30,7 @@ FINANCE_HINTS = (
     "IGV",
 )
 NON_DAILY_HINTS = (
+    "周报",
     "婚姻",
     "被动收入",
     "OPC",
@@ -43,6 +44,8 @@ NON_DAILY_HINTS = (
     "大陆人现在怎么买",
     "奥德赛",
     "尾部风险",
+    "NPD",
+    "纳德拉",
 )
 STOP_TICKERS = {
     "AI",
@@ -60,6 +63,20 @@ STOP_TICKERS = {
     "ADR",
     "API",
     "HTML",
+    "FOMC",
+    "GAAP",
+    "ARR",
+    "FCF",
+    "DCF",
+    "SBC",
+    "DRAM",
+    "NAND",
+    "DUV",
+    "DOD",
+    "FAA",
+    "WTI",
+    "PE",
+    "YTD",
 }
 KEY_TERMS = (
     "缩量",
@@ -102,12 +119,18 @@ def strip_frontmatter(text: str) -> str:
     return text
 
 
+def strip_chart_fences(text: str) -> str:
+    return re.sub(r"```chart[\s\S]*?```", "", text)
+
+
 def is_daily(title: str, text: str) -> bool:
     if any(hint in title for hint in NON_DAILY_HINTS):
         return False
+    if "译文说明：" in text[:300] or "译文说明:" in text[:300]:
+        return False
     if "AI 美股分析师" in title or "AI美股分析师" in title:
         return True
-    if any(hint in title for hint in ("美股", "纳指", "半导体", "科技股", "美光", "SpaceX")):
+    if any(hint in title for hint in ("美股", "纳指", "半导体", "科技股", "美光", "SpaceX", "辉达", "英伟达")):
         return any(hint in text[:2400] for hint in FINANCE_HINTS)
     has_date_suffix = re.search(r"20\d{6}\s*$", title) is not None
     has_market_hint = any(hint in title or hint in text[:1600] for hint in FINANCE_HINTS)
@@ -115,19 +138,20 @@ def is_daily(title: str, text: str) -> bool:
 
 
 def chinese_chars(text: str) -> int:
-    return len(re.findall(r"[\u4e00-\u9fff]", text))
+    return len(re.findall(r"[\u4e00-\u9fff]", strip_chart_fences(text)))
 
 
 def section_count(text: str) -> int:
-    h2 = len(re.findall(r"^##\s+", text, flags=re.M))
+    prose = strip_chart_fences(text)
+    h2 = len(re.findall(r"^##\s+", prose, flags=re.M))
     if h2:
         return h2
-    paragraphs = [p for p in re.split(r"\n\s*\n", text) if p.strip()]
+    paragraphs = [p for p in re.split(r"\n\s*\n", prose) if p.strip()]
     return max(0, len(paragraphs) - 1)
 
 
 def tickers(text: str) -> list[str]:
-    raw = re.findall(r"\b[A-Z]{2,5}\b", text)
+    raw = re.findall(r"\b[A-Z]{2,5}\b", strip_chart_fences(text))
     return [item for item in raw if item not in STOP_TICKERS]
 
 
@@ -143,7 +167,7 @@ def display_path(path: Path, root: Path) -> str:
 
 
 def first_paragraph(text: str) -> str:
-    body = strip_frontmatter(text)
+    body = strip_chart_fences(strip_frontmatter(text))
     body = re.sub(r"^# .*\n", "", body, count=1)
     for part in re.split(r"\n\s*\n", body):
         lines = [line.strip() for line in part.splitlines() if line.strip()]
@@ -151,6 +175,8 @@ def first_paragraph(text: str) -> str:
             lines.pop(0)
         compact = re.sub(r"\s+", " ", " ".join(lines)).strip()
         if compact.startswith(("---", "publish_time:", "url:", "author:", "date:", "![")):
+            continue
+        if re.match(r"^\*{0,2}美东收盘[:：]", compact) and len(compact) < 40:
             continue
         if compact == "美股 · 期权 · 资讯 · 观点":
             continue
@@ -186,11 +212,12 @@ def main() -> int:
     char_counts: list[int] = []
     section_counts: list[int] = []
     for _path, _title, text in selected:
-        char_counts.append(chinese_chars(text))
-        section_counts.append(section_count(text))
-        ticker_counts.update(tickers(text))
+        prose = strip_chart_fences(text)
+        char_counts.append(chinese_chars(prose))
+        section_counts.append(section_count(prose))
+        ticker_counts.update(tickers(prose))
         for term in KEY_TERMS:
-            term_counts[term] += text.count(term)
+            term_counts[term] += prose.count(term)
 
     def avg(values: list[int]) -> int:
         return round(sum(values) / len(values)) if values else 0

@@ -4,7 +4,9 @@
 
 When a research note materially discusses the **USD share price** of a named stock or ETF—its current or closing price, stop, support, resistance, target, entry, exit, or buy/sell range—show a dated **candlestick/K-line** chart for that exact ticker. If several stocks have price setups, include one K-line per instrument. Do not silently substitute a bar chart of hypothetical price levels.
 
-Use **bars** for index percentage changes, breadth, revenue, earnings, CapEx, financial comparisons, or other non-share-price quantities. Plain index point ranges (SPX, NDX) need not be plotted as a single-stock K-line; an ETF with a dollar share-price setup (SPY, QQQ) does.
+Use **bars** (`kind: "bars"`) for index/sector single-day return divergences, geographic revenue exposure comparisons, peer forward-multiple comparisons (e.g., forward P/E across sector leaders), mechanical flow depletion, revenue-promise vs run-rate gaps, or other non-share-price quantities. Plain index point ranges (SPX, NDX) need not be plotted as a single-stock K-line; an ETF with a dollar share-price setup (SPY, QQQ) does. Always include units, reporting period/cutoff, and source attribution in `subtitle`/`caption`.
+
+**Newly listed IPO exception:** When a recently listed stock has too little daily trading history to establish reliable technical support/resistance zones, state that limitation explicitly in prose (or plot its post-IPO daily candles strictly around dated supply events such as lock-up expirations) rather than inventing fine-grained swing levels.
 
 ## Data integrity
 

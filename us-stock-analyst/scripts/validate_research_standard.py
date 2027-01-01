@@ -92,7 +92,8 @@ def validate(root: Path) -> list[str]:
 def validate_draft(text: str) -> list[str]:
     """Validate a daily market brief draft against industrial richness and format standards."""
     errors: list[str] = []
-    lines = text.strip().splitlines()
+    prose_text = re.sub(r"```chart[\s\S]*?```", "", text)
+    lines = prose_text.strip().splitlines()
 
     # 1. H1 Title check
     h1_lines = [line for line in lines if line.startswith("# ")]
@@ -113,46 +114,45 @@ def validate_draft(text: str) -> list[str]:
         if ":" in line or "：" in line:
             errors.append(f"Subheading must not contain colons: {line.strip()}")
 
-    # 3. Forbidden words check
+    # 3. Forbidden words check (on prose excluding chart JSON fences)
     for word in FORBIDDEN_WORDS:
-        count = text.count(word)
+        count = prose_text.count(word)
         if count > 0:
             errors.append(f"Found forbidden or unprofessional word '{word}' ({count} times).")
 
-    # 4. Retail broker keywords
+    # 4. Retail broker keywords (checked across entire draft including chart captions)
     for broker in RETAIL_BROKER_KEYWORDS:
         if broker in text:
             errors.append(f"Found retail broker reference '{broker}'. Use institutional market sources.")
 
     # 5. Assumed prior context check
     for pat in ASSUMED_CONTEXT_PATTERNS:
-        matches = re.findall(pat, text)
+        matches = re.findall(pat, prose_text)
         if matches:
             errors.append(f"Found assumed prior-issue context matching pattern '{pat}' ({len(matches)} times).")
 
     # 6. First-person limit
-    first_person_count = text.count("我") + text.count("我们")
+    first_person_count = prose_text.count("我") + prose_text.count("我们")
     if first_person_count > 12:
         errors.append(f"First-person pronoun count exceeds limit: {first_person_count} > 12.")
 
-    # 7. Length & Richness check
-    char_count = len(re.sub(r"\s+", "", text))
+    # 7. Length & Richness check (prose only, excluding chart JSON fences)
+    char_count = len(re.sub(r"\s+", "", prose_text))
     if char_count < 2200:
-        errors.append(f"Draft is too terse for an industrial-grade brief: {char_count} chars (minimum 2200 required, 2800~3800 recommended).")
+        errors.append(f"Draft is too terse for an industrial-grade brief: {char_count} prose chars (minimum 2200 required, 2800~3800 recommended).")
 
     # 8. Section paragraph richness
-    sections = re.split(r"(?m)^##\s+", text)
+    sections = re.split(r"(?m)^##\s+", prose_text)
     if len(sections) > 1:
         for idx, sec in enumerate(sections[1:], start=0):
             sec_lines = sec.strip().splitlines()
             sec_title = sec_lines[0] if sec_lines else f"Section {idx}"
-            clean_sec = re.sub(r"```chart[\s\S]*?```", "", sec)
-            paragraphs = [p.strip() for p in re.split(r"\n\s*\n", clean_sec)[1:] if len(p.strip()) > 50]
+            paragraphs = [p.strip() for p in re.split(r"\n\s*\n", sec)[1:] if len(p.strip()) > 50]
             if len(paragraphs) < 2:
                 errors.append(f"Section '## {sec_title}' lacks depth: found {len(paragraphs)} substantial paragraphs (minimum 2 required).")
 
-    # 9. Quantitative evidence density
-    metrics_found = re.findall(r"\d+(?:\.\d+)?%|\$\d+(?:\.\d+)?|\b\d+(?:\.\d+)?(?:点|基点|bps|亿|万|美元|元|MW|GW)\b", text)
+    # 9. Quantitative evidence density (prose only)
+    metrics_found = re.findall(r"\d+(?:\.\d+)?%|\$\d+(?:\.\d+)?|\b\d+(?:\.\d+)?(?:点|基点|bps|亿|万|美元|元|MW|GW)\b", prose_text)
     if len(metrics_found) < 6:
         errors.append(f"Insufficient quantitative market data density: found only {len(metrics_found)} specific metric occurrences (minimum 6 required).")
 
@@ -202,6 +202,20 @@ AMD公布最新财报营收录得68亿美元，净利润符合预期，但自由
         draft_errs = validate_draft(sample_valid)
         if draft_errs:
             raise AssertionError(draft_errs)
+
+        # Terse prose padded with huge chart JSON must still fail prose length check
+        chart_padded = (
+            "# 缩量盘整观察 20261230\n\n## 0 盘面简述\n\n"
+            + ("标普500下跌0.8%收报7331点，10年期美债收益率维持在5.06%，成交清淡。" * 2)
+            + "\n\n"
+            + ("资金退守均线下方观望，等待财报季与就业数据提供方向确认，控制仓位。" * 2)
+            + "\n\n```chart\n"
+            + ('{"date":"2026-12-30","o":390.0,"h":395.0,"l":388.0,"c":393.69}\n' * 80)
+            + "```\n"
+        )
+        padded_errs = validate_draft(chart_padded)
+        if not any("too terse" in err for err in padded_errs):
+            raise AssertionError(f"expected prose length error on chart-padded draft, got: {padded_errs}")
 
     print("SELF_TEST_PASS")
     return 0

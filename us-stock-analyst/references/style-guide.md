@@ -65,6 +65,12 @@ Each substantive `##` section advances through five structured phases:
 - For unlocks and float increases, potential supply is not the same as realized selling. Confirm with actual volume, price absorption, and follow-through.
 - For capital-intensive themes, track the slope of spending growth, not just the absolute level. A sudden deceleration can matter more than a still-high CapEx number.
 - In hyperscaler vs compute supplier dynamics, hyperscalers (cash-rich megacap tech) have balance-sheet durability and can pivot to defense by moderating CapEx, whereas hardware/semiconductor suppliers face operating leverage risks when vendor-supported credit or financing cycles slow.
+- In circular AI financing and vendor-backed equipment credit lines, audit both balance sheets side by side: compare the facility coupon against both the borrower's unsecured bond yield and the lender's own cost of debt (a zero or negative spread indicates a demand-lock subsidy funded from FCF at the cost of single-buyer credit concentration), separate authorized credit capacity (`$0` drawn) from actual drawdowns, and separate audited filing terms from media-reported counterparty or chip details.
+- For AI model and platform revenue targets, compare recent sequential monthly ARR run-rate against rigid multi-year compute commitments and quarterly cash burn rather than quoting annual revenue promises in isolation.
+- For legislation, export controls, and entity-list actions, separate procedural status (passed chambers, awaiting signature, effective date, rulemaking window) instead of treating pending bills as enacted bans; stratify companies by disclosed geographic revenue exposure (new tool shipments vs installed-base service/maintenance) and note differences in fiscal periods or customer-HQ vs facility-location reporting bases.
+- For cyclical commodity semiconductors (DRAM/NAND), static peak-cycle P/E misleads because equities price ASP inflections 6–12 months ahead; anchor on spot/contract price curves and two-year consensus dispersion.
+- Track mechanical and retail flow quality rather than static headline numbers: check how much estimated pension rebalance or systematic CTA demand has already been consumed or invalidated by price moves, and distinguish high gross retail turnover ("buy-and-trade" with near-parity sell-to-buy ratios and rapid ~2-month thematic rotation) from net sticky dip-buying cushion.
+- Filter geopolitical strikes through cross-asset confirmation (index futures recovery, crude oil, defense equities, energy/shipping chokepoints); when cross-asset benchmarks shrug off the event, classify it as short-term noise rather than forcing a macro risk-off narrative.
 - When institutional desks or hedge funds turn tactically "neutral" into seasonal weak windows (e.g. September), treat "neutral" not as indecision, but as a deliberate de-risking and long-trimming signal.
 - In systematic flow analysis, tie CTA threshold levels and gamma zones directly to price-invalidation boundaries rather than abstract sentiment.
 
@@ -73,6 +79,7 @@ Each substantive `##` section advances through five structured phases:
 ## Title & Heading Hard Rules
 
 - **Strictly No Colons**: Main H1 title and all H2 subheadings must not contain colons (`:` or `：`). Use natural, engaging phrasing.
+- **Consecutive Numbered Tension Headings**: Number substantive H2 sections consecutively starting from `## 0 ...` (`## 0`, `## 1`, `## 2`, ...) using concrete analytical tension phrasing rather than generic template buckets (avoid bare `市场判断` / `风险提示` / `关注标的` / `交易策略` headings).
 - **Strictly No Retail Broker Software Attribution**: Prohibit retail brokerage labels (e.g., Longbridge, Futu, Tiger Brokers, Snowball). Attribute market quotes to official exchanges or Bloomberg/Reuters terminals.
 - **Arabic Numerals in Metrics**: Always use Arabic numerals (`5%`, `7580 points`, `50 bps`) rather than spelled-out Chinese numerals in titles and metrics.
 
@@ -88,6 +95,10 @@ Each substantive `##` section advances through five structured phases:
 - A bearish thesis and a good short entry are different questions. Near major support, deteriorating downside/upside asymmetry can make chasing the short unattractive even if the group remains weak.
 - Oversold is not a reversal signal by itself; overbought is not a sell signal by itself. Let price structure and volume decide whether momentum extremes matter.
 - A cheaper valuation is not the same as a repaired chart. Do not turn multiple compression into an automatic buy call before price stabilizes.
+- Conversely, when defensive or thematic momentum crowds a software group into triple-digit forward P/E on 20%–30% underlying growth, run the reverse PE/DCF check: even without a headline miss, any deceleration in growth slope triggers sharp de-rating, and vertical breakouts leave thin support cushions ("air pockets") underneath.
+- For newly listed IPOs with short trading histories, state explicitly that daily chart history is too brief for tight technical bands rather than forcing precision support/resistance levels; anchor instead on prospectus valuation drivers and dated lock-up expiration / index-inclusion supply tests.
+- Around market holidays and year-end thin-liquidity sessions, verify exact calendar settlement dates for seasonal windows (early closes, weekend/holiday roll-forwards) and treat low-volume moving-average crosses or breaks as provisional until full institutional volume confirms.
+- Frame discretionary positioning or risk-reward restraint explicitly as a subjective judgement (e.g., "按我的主观观点" / "我的主观判断是") paired with conditions and invalidation boundaries.
 - When stock-level action is mostly industry-driven, let the sector ETF or group resistance control conviction.
 - Always distinguish between prior resistance becoming a durable support floor versus short-lived sentiment spikes that fail at key overhead resistance.
 - Do not close the daily note with a formulaic three-path section. Put the level and the action in the ticker or sector paragraph. A scenario tree can stay in working notes when an event needs one.
