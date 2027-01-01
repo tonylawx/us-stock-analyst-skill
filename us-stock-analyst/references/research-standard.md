@@ -76,17 +76,24 @@ A beat is not automatically bullish. The market may be reacting to guidance, cap
 
 ### Sector Micro-Accounting Toolkits
 
-1. **AI Hardware & Semiconductors**:
+1. **AI Hardware, Equipment & Memory Cycles**:
    - Calculate unit economics: chip ASP ($\$30\text{k}\sim\$40\text{k}$) $\to$ server rack CDU liquid cooling and power delivery capex $\to$ 3-year linear depreciation $\to$ industrial power cost (cents/kWh) $\to$ compute rental break-even hourly rate ($\$/\text{hr}$).
    - Interconnection queues and transformer delivery cycles (36–48 months) represent physical constraints that outrank pure silicon throughput.
-2. **Cloud & Enterprise SaaS**:
-   - Verify ARR growth against Net Retention Rate (NRR).
-   - Evaluate customer acquisition payback period (CAC Payback Months) and the Rule of 40 (Growth Rate + FCF Margin).
+   - Under export-control or entity-list shifts, stratify geographic revenue exposure across system shipments vs installed-base maintenance/services, and note fiscal-period or customer-HQ vs fab-location reporting differences.
+   - For memory (DRAM/NAND) and commodity chips, discount peak-margin trailing P/E against spot/contract price curves and 6–12 month forward ASP inflection lead times.
+2. **Cloud, Cybersecurity & Enterprise SaaS**:
+   - Verify ARR growth against Net Retention Rate (NRR), and separate M&A-lifted growth from organic next-fiscal-year ARR guidance deceleration.
+   - Evaluate customer acquisition payback period (CAC Payback Months), SBC-adjusted vs unadjusted FCF margins, and the Rule of 40 (Growth Rate + FCF Margin).
+   - Run reverse PE/DCF checks when momentum pushes multiples past `100x` forward earnings or `30x+` sales on `20%–30%` growth, and check enterprise buyer ROI discipline (token budget cuts or open-source substitution).
    - Distinguish organic revenue acceleration from vendor-financed or bundled promotional contracts.
 3. **Capital-Intensive Manufacturing & EV**:
    - Scrutinize vehicle/unit gross margins excluding regulatory credits.
    - Contrast factory tooling amortization against unencumbered operating cash flow.
    - Track balance-sheet runway (cash + equivalents relative to quarterly net burn rate).
+4. **AI Infrastructure Financing & Circular Credit Loops**:
+   - Audit borrower and lender balance sheets side by side: compare secured equipment facility coupons against both the borrower's secondary unsecured bond yields (quantifying interest savings vs off-cap accounting classification) and the lender's own bond yields (negative/zero lending spread signals a FCF-funded demand-lock subsidy that increases single-buyer concentration risk).
+   - Separate authorized credit capacity (`$0` drawn) from actual drawdowns and live silicon deployment, and explicitly separate SEC/earnings filing facts from media-sourced counterparty or custom-chip attributions.
+   - Extrapolate recent sequential monthly ARR growth against non-cancellable multi-year cloud/compute payment schedules and quarterly burn to expose forward revenue gaps.
 
 ---
 
@@ -170,12 +177,13 @@ Before downstream publishing, verify:
 
 - The opening states the true market line, not merely the loudest headline.
 - The information cutoff and target market date are clear in the working notes.
-- Facts, company statements, estimates, interpretations, and scenarios are not blended.
+- Facts, company statements, estimates, interpretations, and scenarios are not blended; audited filing disclosures (credit terms, collateral, drawn balance) are explicitly distinguished from media-sourced details, and pending bills are not described as enacted law.
 - Material figures retain period, currency, units, and accounting basis.
 - Each major conclusion has direct evidence and a mechanism.
 - Price explanations carry an honest confidence level.
-- Earnings analysis covers cash conversion and expectations when material.
-- Decision levels say what changes above, below, or after the stated horizon.
+- Earnings and financing analysis covers cash conversion, debt/lease burden, and expectations when material.
+- Mechanical or retail flow claims check remaining unspent capacity, net retention vs gross turnover, and whether trigger levels remain active.
+- Decision levels say what changes above, below, or after the stated horizon (and newly listed equities with insufficient chart history avoid fabricated technical bands).
 - Secondary tickers serve one core tension.
 - No transcript, source, level, or quotation was invented.
 - Publishing-format checks remain separate from research-quality checks.

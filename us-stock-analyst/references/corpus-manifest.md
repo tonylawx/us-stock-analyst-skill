@@ -1,8 +1,8 @@
 # Blog Corpus Manifest
 
 - Source archive: public blog archive
-- Selected daily articles: 112
-- Excluded/non-daily articles: 13
+- Selected daily articles: 168
+- Excluded/non-daily articles: 25
 
 ## Selected Daily Articles
 
@@ -101,23 +101,79 @@
 - `archive/2026-09-11-92abda.md` | 利息支出飙了，费半再卡线 20260911 | chars=1731 | sections=5
 - `archive/2026-09-14-5af96e.md` | 费半全线收跌，AI放缓不是摔杯 20260914 | chars=1925 | sections=5
 - `archive/2026-09-15-0e2794.md` | 十年期站上5%，费半先把486看住 20260915 | chars=1585 | sections=5
-- `archive/2026-09-16-6995e8.md` | 十年期先熄火，网络安全把利润看住 20260916 | chars=1846 | sections=5
-- `archive/2026-09-17-6fc88d.md` | 半导体容错极小，AMD 领着冲前高 20260917 | chars=1957 | sections=4
-- `archive/2026-09-18-569161.md` | 芯片冲出箱体，指数还是没方向 20260918 | chars=1348 | sections=4
+- `archive/2026-09-16-6995e8.md` | 十年期先熄火，网络安全把利润看住 20260916 | chars=1783 | sections=5
+- `archive/2026-09-17-6fc88d.md` | 半导体容错极小，AMD 领着冲前高 20260917 | chars=1915 | sections=4
+- `archive/2026-09-18-569161.md` | 芯片冲出箱体，指数还是没方向 20260918 | chars=1320 | sections=4
 - `archive/2026-09-21-636103.md` | META 过 730，CPU 比 GPU 更急 20260921 | chars=1477 | sections=4
 - `archive/2026-09-22-0e78f1.md` | 纳指新高，别把 AMZN 跟歪 20260922 | chars=1565 | sections=6
 - `archive/2026-09-23-3e5a09.md` | 十年债冲上 5.1%，罗素先砸 20260923 | chars=2049 | sections=6
 - `archive/2026-09-24-0e34f8.md` | META 冲到 778，指数只是看起来稳 20260924 | chars=1522 | sections=6
 - `archive/2026-09-25-2e0f0d.md` | 微软放量过 514，META 先歇脚 20260925 | chars=1461 | sections=6
-- `archive/2026-09-28-4d1111.md` | 回购托住英伟达，纳指期货多头挤满了 20260928 | chars=1977 | sections=8
-- `archive/2026-09-29-93c5c0.md` | 摩根大通转战术看涨，十年期仍收在 5.26% 20260929 | chars=2412 | sections=8
-- `archive/2026-09-30-799237.md` | 美光强财报之后，第四季度先守好风险边界 20260930 | chars=1628 | sections=6
-- `archive/2026-10-01-8e0498.md` | 半导体突破之后，先看确认，再看现金 20261001 | chars=2067 | sections=6
-- `archive/2026-10-02-9e7017.md` | 非农只增 2.9 万，QQQ 照样收在新高 20261002 | chars=1722 | sections=7
-- `archive/2026-10-05-cd36c9.md` | 标普和谁都不同步了，对冲基金不加仓只等抬轿 20261005 | chars=2102 | sections=7
-- `archive/2026-10-06-7bd6c0.md` | 十家公司扛走三季度68%盈利增长，行情要看剩下的中位数 20261006 | chars=2380 | sections=6
-- `archive/2026-10-07-3a22c4.md` | 缩量下跌先别当风险，SPCX 又在为芯片借钱 20261007 | chars=2139 | sections=7
-- `archive/2026-10-08-0c9f1e.md` | 不是崩，是科技在还债 20261008 | chars=1673 | sections=7
+- `archive/2026-09-28-4d1111.md` | 回购托住英伟达，纳指期货多头挤满了 20260928 | chars=1927 | sections=8
+- `archive/2026-09-29-93c5c0.md` | 摩根大通转战术看涨，十年期仍收在 5.26% 20260929 | chars=2372 | sections=8
+- `archive/2026-09-30-799237.md` | 美光强财报之后，第四季度先守好风险边界 20260930 | chars=1604 | sections=6
+- `archive/2026-10-01-8e0498.md` | 半导体突破之后，先看确认，再看现金 20261001 | chars=2043 | sections=6
+- `archive/2026-10-02-9e7017.md` | 非农只增 2.9 万，QQQ 照样收在新高 20261002 | chars=1662 | sections=7
+- `archive/2026-10-05-cd36c9.md` | 标普和谁都不同步了，对冲基金不加仓只等抬轿 20261005 | chars=2044 | sections=7
+- `archive/2026-10-06-7bd6c0.md` | 十家公司扛走三季度68%盈利增长，行情要看剩下的中位数 20261006 | chars=2369 | sections=6
+- `archive/2026-10-07-3a22c4.md` | 缩量下跌先别当风险，SPCX 又在为芯片借钱 20261007 | chars=2118 | sections=7
+- `archive/2026-10-08-0c9f1e.md` | 不是崩，是科技在还债 20261008 | chars=1663 | sections=7
+- `archive/2026-10-08-3a0de7.md` | 科技股还债，消费反弹先看 XLP 84.8 20261008 | chars=1203 | sections=4
+- `archive/2026-10-09-b67fce.md` | 指数收复周四，运营商被 800 兆赫砸穿 20261009 | chars=821 | sections=4
+- `archive/2026-10-12-cd7455.md` | 缩量之下，科技遇冷，工业获资金青睐 20261012 | chars=2052 | sections=7
+- `archive/2026-10-13-d17f32.md` | 开支还在加，增速先见了顶 20261013 | chars=2040 | sections=6
+- `archive/2026-10-14-cf1e09.md` | 通胀回温，AI算力融资账被重新审视 20261014 | chars=1554 | sections=5
+- `archive/2026-10-15-e7516d.md` | AI仓位退潮，SOXX 486美元进入技术验证区 20261015 | chars=1276 | sections=6
+- `archive/2026-10-16-6246c2.md` | AI增长没停，市场先给高增长降价 20261016 | chars=1647 | sections=6
+- `archive/2026-10-19-abcc9a.md` | 亚马逊撑住指数，杠杆资金押注反弹 20261019 | chars=1358 | sections=5
+- `archive/2026-10-20-4c446b.md` | 市场宽度接棒，科技股仍需财报证明 20261020 | chars=948 | sections=4
+- `archive/2026-10-21-788e8f.md` | META不肯报出明年CapEx，AI链还需自己证明 20261021 | chars=1538 | sections=6
+- `archive/2026-10-22-f1f877.md` | SOXX 放量破位：AI 资本开支开始接受现金流检验 20261022 | chars=1932 | sections=7
+- `archive/2026-10-23-720e9b.md` | 高盛客户八天七减仓，QQQ 698成下周分水岭 20261023 | chars=1011 | sections=5
+- `archive/2026-10-26-f2c7e5.md` | SOXX反弹2.85%，大科技还得回答钱从哪里来 20261026 | chars=2248 | sections=6
+- `archive/2026-10-27-446449.md` | 大摩看好年底8000点，但半导体要先扛过三场清算 20261027 | chars=2368 | sections=4
+- `archive/2026-10-28-17e911.md` | 微软AI兑现，谷歌还要等一季 20261028 | chars=2202 | sections=6
+- `archive/2026-10-29-704381.md` | 科技股跳水，亚马逊与英特尔接棒：周五能守住吗 20261029 | chars=1989 | sections=6
+- `archive/2026-10-30-1b0d8a.md` | 纳指与半导体双破位：AI融资分化，11月盯紧三件事 20261030 | chars=2233 | sections=5
+- `archive/2026-11-02-75a08e.md` | 甲骨文一次用完200亿美元融资额度，AI行情的账单来了 20261102 | chars=2250 | sections=5
+- `archive/2026-11-03-da0ab2.md` | AMD指引冲上170亿美元，现金流为何反而缩水六成 20261103 | chars=2252 | sections=5
+- `archive/2026-11-04-3dfaab.md` | 半导体跌3%，微软亚马逊却大涨，AI资金正在换位置 20261104 | chars=2520 | sections=5
+- `archive/2026-11-05-9305e1.md` | SOXX 拆股顺便把股市拆了？ 20261105 | chars=1668 | sections=6
+- `archive/2026-11-06-531cfb.md` | IREN涨20%，90亿美元不等于账上现金 20261106 | chars=1578 | sections=5
+- `archive/2026-11-09-f012ad.md` | 美股暴涨2%，英伟达独跌4%，170美元守住就安全吗 20261109 | chars=2494 | sections=5
+- `archive/2026-11-10-912e71.md` | CoreWeave手握1325亿美元订单，现金还够用吗 20261110 | chars=2374 | sections=6
+- `archive/2026-11-11-7ebf94.md` | 英伟达盘后急跌8%，黄仁勋若离任谁将接棒 20261111 | chars=2556 | sections=5
+- `archive/2026-11-12-aa6956.md` | 辉达盘中跌14%后收回至166美元，下周二财报才改写结论 | chars=2046 | sections=6
+- `archive/2026-11-13-c915c8.md` | 黄仁勋辞职后，5000亿美元AI融资有多稳 20261113 | chars=2946 | sections=7
+- `archive/2026-11-16-d7e7d1.md` | AI芯片跌成重灾区，NVDA财报会不会关上融资闸门 20261116 | chars=1753 | sections=5
+- `archive/2026-11-17-051935.md` | 浑水披露英伟达空头头寸，财报能救半导体板块吗 20261117 | chars=1303 | sections=4
+- `archive/2026-11-18-119682.md` | Anthropic定价83美元，美股买盘回来了吗 20261118 | chars=1390 | sections=5
+- `archive/2026-11-19-93ddf9.md` | 标普高开后跌破7200点，下一道防线在哪 20261119 | chars=1729 | sections=6
+- `archive/2026-11-20-97000e.md` | 标普跌破7000点，SPY离671美元还有多远 20261120 | chars=1588 | sections=5
+- `archive/2026-11-24-3dec7f.md` | 半导体重挫近8%，AI投资开始接受现金流检验 20261124 | chars=1757 | sections=5
+- `archive/2026-11-24-a40c27.md` | 半导体重挫近8%，AI基建的融资账该怎么算 20261124 | chars=2090 | sections=6
+- `archive/2026-11-24-c32bea.md` | 黄仁勋回归带动芯片股急涨，标普7200点能守住吗 20261124 | chars=1400 | sections=4
+- `archive/2026-11-25-30bff0.md` | V型反抽修复了价格，AI信用风险还没修复 20261125 | chars=2692 | sections=6
+- `archive/2026-11-25-b36f9c.md` | 盘中V转之后，空头撤退还是新买盘回来了？ 20261125 | chars=2421 | sections=7
+- `archive/2026-11-30-654464.md` | 标普反弹了，底部还没确认：6800点能守住吗？ 20261130 | chars=1868 | sections=6
+- `archive/2026-12-01-0d33fd.md` | 三连涨重回200日线，圣诞行情能走多远？ 20261201 | chars=1962 | sections=6
+- `archive/2026-12-02-7da0da.md` | AI采用率升至25%，利润率却没跟上；标普7500点等谁来买单 20261202 | chars=2037 | sections=5
+- `archive/2026-12-03-4becdc.md` | 量子密码警报点燃网络安全，半导体反弹仍卡在压力位 20261203 | chars=1195 | sections=4
+- `archive/2026-12-04-b1a23f.md` | AI收入增速撞上算力账单，科技股开始重估 20261204 | chars=2052 | sections=6
+- `archive/2026-12-07-24f6d7.md` | 数据中心支出预期被砍，AI硬件先过估值关 20261207 | chars=1302 | sections=4
+- `archive/2026-12-08-ff90cb.md` | 四大科技估值与走势分裂，反弹能否延续要看防御资金 20261208 | chars=1065 | sections=4
+- `archive/2026-12-09-7d5a00.md` | 美联储把明年加息路径推高，英伟达交表仍留下内控风险 20261209 | chars=1382 | sections=4
+- `archive/2026-12-10-862fe4.md` | 近95%标普成分股下跌，AI融资链开始接受压力测试 20261210 | chars=1403 | sections=5
+- `archive/2026-12-11-c1b4b9.md` | 流动性回来了，AI利润率还得过关 20261211 | chars=1336 | sections=5
+- `archive/2026-12-14-6e65d5.md` | 买盘稀缺，先等三巫日：Oracle云业务爆发，现金流压力也在放大 20261214 | chars=1779 | sections=6
+- `archive/2026-12-15-2d92dc.md` | 美股日报 JPM下调标普目标，周五6800收盘位牵动反弹预期 20261215 | chars=1318 | sections=6
+- `archive/2026-12-16-2facfb.md` | 半导体一根阳线，市场就见底了吗 20261216 | chars=2288 | sections=6
+- `archive/2026-12-21-3cc9dd.md` | 芯片设备股先跌，出口管制的影响才刚开始 20261221 | chars=1998 | sections=5
+- `archive/2026-12-22-a3d3ab.md` | 美股现金垫不厚，芯片股先扛不住 20261222 | chars=1761 | sections=6
+- `archive/2026-12-23-920909.md` | 圣诞行情启动，但低成交量下的突破仍需确认 20261223 | chars=1306 | sections=4
+- `archive/2026-12-28-71f7ce.md` | 美股节前缩量守住均线，芯片双线博弈与OpenAI收入缺口检验明年兑现 20261228 | chars=3046 | sections=5
+- `archive/2026-12-29-87ce0d.md` | 养老金年底买盘消耗逾八成，散户买100卖97会如何改写明年美股承接逻辑 20261229 | chars=1831 | sections=4
+- `archive/2026-12-30-6ceb08.md` | 鹰派纪要压低标普200日线，循环融资与百倍网安股还能撑起多少跨年溢价 20261230 | chars=3050 | sections=5
 
 ## Excluded Reference Articles
 
@@ -134,3 +190,15 @@
 - `archive/2026-06-24-39020e.md` | 2026 年的“黑灯工厂”：一个全流程 Agent 完成的开源组件
 - `archive/2026-06-30-e2c8b5.md` | 如何让你的 agent 拉出一坨漂亮的屎
 - `archive/2026-08-10-01a8e7.md` | NVDA循环融资惹疑，BRK加速回购更硬
+- `archive/2026-10-25-881255.md` | 【科技周报】英伟达改建停运核电站建AI工厂，OpenAI全离线训练难挡模型关停监控 20261025
+- `archive/2026-10-26-ec9cb0.md` | 【全球宏观周报】原油飙破116美元引发通胀警报，十年期美债重返5%重压美股估值 20261026
+- `archive/2026-11-01-155820.md` | 【科技周报】Terra百万输入1美元，企业AI还得算交付成本 20261101
+- `archive/2026-11-02-e19d64.md` | 【财经周报】长债利率降了，科技股为什么还是跌 20261102
+- `archive/2026-11-08-d306bc.md` | 【科技周报】Marvell为何给Lumentum开出1150亿美元估值 20261108
+- `archive/2026-11-09-c07731.md` | 【财经周报】美债收益率降了，AI股票为什么跌得更凶 20261109
+- `archive/2026-11-15-799f5a.md` | 【科技周报】谷歌把每百万词元1.50美元的模型铺进了搜索 20261115
+- `archive/2026-11-15-eaddb1.md` | 长大以后，我成了你——NPD 的自我救赎
+- `archive/2026-11-16-a51c7e.md` | 【财经周报】美国通胀、中国出口和油价背后的成本转移 20261116
+- `archive/2026-11-22-48149a.md` | 【科技周报】GPT-6.2分成两档，哪些工作值得交给Astra 20261122
+- `archive/2026-11-23-9b5a3c.md` | 【财经周报】欧元区通胀升至4%，高利率的账谁来付 20261123
+- `archive/2026-12-29-a5d91e.md` | 纳德拉自白，AI 跑分再高也未必换来普通人的黄金时代 20261229
